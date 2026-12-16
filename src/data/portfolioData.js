@@ -1,4 +1,4 @@
-export const resumePath = '/Ogundijo_Stephen_Abiodun_Resume.pdf'
+export const resumePath = '/Oladayo_Stephen_Abiodun_Resume.pdf'
 
 export const navigation = [
   { label: 'About', href: '#about' },
